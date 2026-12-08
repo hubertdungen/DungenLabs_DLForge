@@ -104,8 +104,8 @@ function Classified({ t }) {
 }
 
 function Visual({ p, t, lang, large }) {
-  if (p.shots.length) {
-    const s = p.shots[0];
+  const s = p.shots.find((x) => !x.video);
+  if (s) {
     return (
       <img
         src={`${BASE}shots/${s.file}-720.webp`}
