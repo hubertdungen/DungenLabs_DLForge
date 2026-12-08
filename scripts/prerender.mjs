@@ -16,7 +16,7 @@ for (const p of PROJECTS) {
   const url = `${SITE}/${p.id}/`;
   const title = p.seo?.title || `${name} · ${p.tagline.en.replace(/\.$/, '')} · DL Forge`;
   const desc = p.seo?.description || p.summary.en;
-  const shots = p.shots || [];
+  const shots = (p.shots || []).filter((s) => !s.video);
   const img = p.seo?.image ? SITE + p.seo.image : shots[0] ? `${SITE}/shots/${shots[0].file}-${shots[0].large ? 1440 : 720}.webp` : `${SITE}/og.png`;
   const ld = {
     '@context': 'https://schema.org',
