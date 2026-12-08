@@ -72,6 +72,7 @@ export const PROJECTS = [
     ],
     shots: [
       shot('preflight-library', 'Library: War Thunder ready, with Play, Triple screen and the PC check', 'Biblioteca: War Thunder pronto, com Play, Triple screen e a verificação do PC'),
+      shot('preflight-tour', 'Tour in motion: library, PC check, known issues and the launch screen', 'Visita em movimento: biblioteca, verificação do PC, problemas conhecidos e ecrã de lançamento', false),
       shot('preflight-known-issues', 'SnowRunner: known issues, each with what Preflight does about it', 'SnowRunner: problemas conhecidos, cada um com o que o Preflight faz'),
       shot('preflight-launch', 'Launch screen: every step, with a button to put everything back', 'Ecrã de lançamento: cada passo, com um botão para repor tudo'),
     ],
