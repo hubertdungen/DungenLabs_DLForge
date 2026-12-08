@@ -542,7 +542,19 @@ function CaseModal({ id, onClose, t, lang }) {
 
         <figure className="case-media">
           <div className="case-stage">
-            {n ? (
+            {n && s.video ? (
+              <video
+                key={s.file}
+                src={`${BASE}shots/${s.file}.mp4`}
+                poster={`${BASE}shots/${s.file}-poster.webp`}
+                aria-label={s.alt[lang]}
+                autoPlay={!matchMedia('(prefers-reduced-motion: reduce)').matches}
+                muted
+                loop
+                playsInline
+                controls
+              />
+            ) : n ? (
               <img
                 key={s.file}
                 src={`${BASE}shots/${s.file}-720.webp`}
@@ -572,7 +584,7 @@ function CaseModal({ id, onClose, t, lang }) {
             <div className="thumbs">
               {shots.map((x, i) => (
                 <button key={x.file} type="button" aria-pressed={i === cur} onClick={() => setIdx(i)}>
-                  <img src={`${BASE}shots/${x.file}-720.webp`} alt="" loading="lazy" />
+                  <img src={`${BASE}shots/${x.file}-${x.video ? 'poster' : '720'}.webp`} alt="" loading="lazy" />
                   <span className="sr-only">{x.alt[lang]}</span>
                 </button>
               ))}

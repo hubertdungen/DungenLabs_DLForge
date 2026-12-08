@@ -5,6 +5,8 @@ const GH = 'https://github.com/hubertdungen/';
 
 // shot(file, en, pt, large): large = a 1440w variant exists next to the 720w one.
 const shot = (file, en, pt, large = true) => ({ file, alt: { en, pt }, large });
+// clip(file, en, pt): a short muted loop, shots/<file>.mp4 with shots/<file>-poster.webp. Never first in a gallery.
+const clip = (file, en, pt) => ({ file, alt: { en, pt }, video: true });
 
 export const FILTERS = ['all', 'apps', 'games', 'mods', 'tools'];
 
@@ -72,7 +74,7 @@ export const PROJECTS = [
     ],
     shots: [
       shot('preflight-library', 'Library: War Thunder ready, with Play, Triple screen and the PC check', 'Biblioteca: War Thunder pronto, com Play, Triple screen e a verificação do PC'),
-      shot('preflight-tour', 'Tour in motion: library, PC check, known issues and the launch screen', 'Visita em movimento: biblioteca, verificação do PC, problemas conhecidos e ecrã de lançamento', false),
+      clip('preflight-tour', 'The 40-second tour: library, PC check, known issues and the launch screen', 'A visita de 40 segundos: biblioteca, verificação do PC, problemas conhecidos e ecrã de lançamento'),
       shot('preflight-known-issues', 'SnowRunner: known issues, each with what Preflight does about it', 'SnowRunner: problemas conhecidos, cada um com o que o Preflight faz'),
       shot('preflight-launch', 'Launch screen: every step, with a button to put everything back', 'Ecrã de lançamento: cada passo, com um botão para repor tudo'),
     ],
@@ -136,7 +138,7 @@ export const PROJECTS = [
     ],
     shots: [
       shot('grimorio-build', 'Build: plain-word search ("pirates that make treasure"), deck list and suggestions', 'Construir: pesquisa em linguagem simples («piratas que fazem tesouros»), lista e sugestões'),
-      shot('grimorio-coliseum', 'Coliseum in motion: a 4-player Commander pod replayed from a tournament', 'Coliseu em movimento: uma mesa de Commander a 4 repetida de um torneio', false),
+      clip('grimorio-coliseum', 'Coliseum in motion: a 4-player Commander pod replayed from a tournament', 'Coliseu em movimento: uma mesa de Commander a 4 repetida de um torneio'),
       shot('grimorio-suggestions', 'Strengthen the deck: explained swaps by role', 'Reforçar o baralho: trocas explicadas por função'),
       shot('grimorio-game', 'Coliseum: Forge plays your deck, with the live stack', 'Coliseu: o Forge joga o teu baralho, com a pilha ao vivo'),
       shot('grimorio-universe', 'Universe: the 3D map of every card', 'Universo: o mapa 3D de todas as cartas'),
