@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { PROJECTS, FILTERS, SB2_MODS, FEATURED } from './data.js';
+import { PROJECTS, FILTERS, SB2_MODS, ROSTERS, FEATURED } from './data.js';
 import { UI } from './i18n.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -25,6 +25,8 @@ function initialLang() {
 }
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' };
+// Catalogue cards that span two columns on wide screens.
+const WIDE = ['preflight', 'grimorio', 'sb2', 'multiscreen'];
 
 /* ---------- visuals for projects without screenshots ---------- */
 
@@ -315,9 +317,9 @@ function Work({ t, lang, openProject }) {
           {list.map((p, i) => {
             const tag = visualTag(p, t);
             return (
-              <li key={p.id} className={`card${['grimorio', 'sb2', 'multiscreen'].includes(p.id) ? ' wide' : ''}`} style={{ '--i': i }}>
+              <li key={p.id} className={`card${WIDE.includes(p.id) ? ' wide' : ''}`} style={{ '--i': i }}>
                 <div className="card-media">
-                  <Visual p={p} t={t} lang={lang} large={['grimorio', 'sb2', 'multiscreen'].includes(p.id)} />
+                  <Visual p={p} t={t} lang={lang} large={WIDE.includes(p.id)} />
                   <span className="kinds" aria-hidden="true">
                     {p.kinds.map((k) => <span key={k} className={`kind-chip k-${k}`}>{t.kinds[k]}</span>)}
                   </span>
@@ -597,7 +599,7 @@ function CaseModal({ id, onClose, t, lang }) {
               <>
                 <h3>{m.mods}</h3>
                 <ul className="roster">
-                  {SB2_MODS.map((x) => (
+                  {ROSTERS[p.id].map((x) => (
                     <li key={x.name}><a href={x.href} {...ext}><b>{x.name}</b> <span>{x.line[lang]}</span></a></li>
                   ))}
                 </ul>

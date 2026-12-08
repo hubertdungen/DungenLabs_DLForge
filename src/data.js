@@ -10,6 +10,73 @@ export const FILTERS = ['all', 'apps', 'games', 'mods', 'tools'];
 
 export const PROJECTS = [
   {
+    id: 'preflight',
+    name: 'Preflight',
+    kinds: ['apps'],
+    icon: '/icons/preflight.png',
+    stack: ['C#', 'WPF', '.NET Framework 4.8', 'OpenTrack', 'HidHide'],
+    licence: { en: 'MIT, open source', pt: 'MIT, código aberto' },
+    status: { en: 'Beta · release 0.2.1', pt: 'Beta · release 0.2.1' },
+    type: { en: 'Windows desktop app · C# and WPF', pt: 'App de secretária para Windows · C# e WPF' },
+    platforms: { en: 'Windows 10 or 11, 64-bit', pt: 'Windows 10 ou 11, 64 bits' },
+    seo: {
+      title: 'Preflight · Triple screens, HOTAS, head tracking and wheels in one launcher · DL Forge',
+      description: 'Preflight is a free, open source game launcher for Windows. Pick a game and press Play: it switches the side monitors, writes the 7680×1440 resolution without NVIDIA Surround, starts OpenTrack and spreads the window over three screens, then puts everything back when you quit. Wheels, pedals and HOTAS detected on plug-in, and the known issues of 14 games with sources and fixes.',
+      keywords: 'triple screen, triple monitor, 7680x1440, without NVIDIA Surround, HOTAS, OpenTrack, TrackIR, head tracking, sim racing wheel, MOZA, HidHide, War Thunder, X4, Star Citizen, SnowRunner, DCS, game launcher, Windows',
+    },
+    tagline: {
+      en: 'Triple screens, HOTAS, head tracking and wheels, ready before every game.',
+      pt: 'Três monitores, HOTAS, head tracking e volantes, prontos antes de cada jogo.',
+    },
+    summary: {
+      en: 'A game launcher for Windows. Pick a game and press Play: Preflight puts the side monitors in the right mode, writes the wide resolution to the game\'s config file, starts OpenTrack and spreads the window over the three screens. When you quit, everything goes back the way it was. It covers 14 games, five of them with their own triple-screen tool.',
+      pt: 'Um launcher de jogos para Windows. Escolhes o jogo e carregas em Play: o Preflight põe os monitores laterais no modo certo, escreve a resolução larga no ficheiro de configuração do jogo, arranca o OpenTrack e espalha a janela pelos três ecrãs. Quando sais, repõe tudo como estava. Cobre 14 jogos, cinco deles com a sua própria ferramenta de três ecrãs.',
+    },
+    problem: {
+      en: 'A cockpit takes a checklist before every flight: side monitors switched, the wide resolution in a config file, OpenTrack on the right profile, the joystick that confuses the game hidden away. And every game has its own bugs with wheels and sticks. Preflight runs the checklist in one click and shows the known issues of the game you picked, with their sources.',
+      pt: 'Um cockpit pede uma checklist antes de cada voo: monitores laterais trocados, a resolução larga num ficheiro de configuração, o OpenTrack no perfil certo, o joystick que confunde o jogo escondido. E cada jogo tem os seus bugs com volantes e joysticks. O Preflight corre a checklist num clique e mostra os problemas conhecidos do jogo escolhido, com as fontes.',
+    },
+    features: {
+      en: [
+        'Triple screen without NVIDIA Surround: one 7680×1440 window over three monitors, even with 1080p sides through DSR/DLDSR',
+        'Starts OpenTrack with the game and the right profile: TrackIR/freetrack, UDP or mouse-look',
+        'Detects wheels, pedals, shifters, HOTAS, button boxes and gamepads as you plug them in, and says whether the game supports them',
+        'Wheel steps per brand (MOZA, Logitech, Thrustmaster, Fanatec and others); saves and restores your wheel setup and bindings',
+        'Known issues per game, with links to the sources: what Preflight fixes, what it fixes in part, what a few steps fix, with a Fix it now button where it can',
+        'Hides the controllers that confuse a game, through HidHide',
+        'A launch screen with every step and a button to stop and put everything back',
+        'Backs up every game file it changes, and restores it next time it opens if the PC switched off mid-game',
+        'War Thunder, X4, Star Citizen, Shadows of Doubt and SpaceBourne 2 with their own tool; Elite Dangerous, SnowRunner, RoadCraft, Arma 3, both truck sims, DCS World and Flight Simulator 2020 and 2024 as experimental',
+      ],
+      pt: [
+        'Três ecrãs sem NVIDIA Surround: uma janela de 7680×1440 sobre três monitores, mesmo com laterais 1080p através de DSR/DLDSR',
+        'Arranca o OpenTrack com o jogo e o perfil certo: TrackIR/freetrack, UDP ou mouse-look',
+        'Deteta volantes, pedais, shifters, HOTAS, button boxes e comandos assim que os ligas, e diz se o jogo os suporta',
+        'Passos por marca de volante (MOZA, Logitech, Thrustmaster, Fanatec e outras); guarda e repõe a configuração do volante e os bindings',
+        'Problemas conhecidos por jogo, com links para as fontes: o que o Preflight corrige, o que corrige em parte, o que se resolve em alguns passos, com um botão Fix it now onde dá',
+        'Esconde dos jogos os controladores que os confundem, através do HidHide',
+        'Um ecrã de lançamento com cada passo e um botão para parar e repor tudo',
+        'Faz backup de cada ficheiro de jogo que muda e, se o PC desligar a meio, repõe tudo na próxima vez que abre',
+        'War Thunder, X4, Star Citizen, Shadows of Doubt e SpaceBourne 2 com ferramenta própria; Elite Dangerous, SnowRunner, RoadCraft, Arma 3, os dois simuladores de camiões, DCS World e Flight Simulator 2020 e 2024 em modo experimental',
+      ],
+    },
+    note: {
+      en: 'No DLL injection, no memory reads or writes, no anti-cheat bypass: only config files and the normal Windows window APIs. Two exceptions, both in single-player games: X4 Triple Screen loads a window hook into X4, and SB2 HOTAS installs a UE4SS mod. Experimental means the wide resolution and a borderless window over three screens, without a dedicated tool. The exe is not signed, so Windows SmartScreen may ask first. Games, trademarks and cover art belong to their owners.',
+      pt: 'Não injeta DLLs, não lê nem escreve memória e não contorna anti-cheats: só ficheiros de configuração e as APIs normais de janelas do Windows. Duas exceções, ambas em jogos single-player: o X4 Triple Screen carrega um hook de janela no X4, e o SB2 HOTAS instala um mod UE4SS. Experimental quer dizer resolução larga e janela sem bordas nos três ecrãs, sem ferramenta dedicada. O exe não está assinado, por isso o SmartScreen do Windows pode perguntar primeiro. Os jogos, as marcas e as capas pertencem aos respetivos donos.',
+    },
+    links: [
+      { label: { en: 'Download', pt: 'Transferir' }, href: GH + 'preflight/releases' },
+      { label: { en: 'Source', pt: 'Código' }, href: GH + 'preflight' },
+      { label: { en: 'README in English', pt: 'README em inglês' }, href: GH + 'preflight/blob/main/docs/README.en.md' },
+      { label: { en: '40-second tour (MP4)', pt: 'Visita de 40 segundos (MP4)' }, href: GH + 'preflight/releases/download/v0.2.1-beta/preflight-tour.mp4' },
+    ],
+    shots: [
+      shot('preflight-library', 'Library: War Thunder ready, with Play, Triple screen and the PC check', 'Biblioteca: War Thunder pronto, com Play, Triple screen e a verificação do PC'),
+      shot('preflight-known-issues', 'SnowRunner: known issues, each with what Preflight does about it', 'SnowRunner: problemas conhecidos, cada um com o que o Preflight faz'),
+      shot('preflight-launch', 'Launch screen: every step, with a button to put everything back', 'Ecrã de lançamento: cada passo, com um botão para repor tudo'),
+    ],
+  },
+  {
     id: 'grimorio',
     name: 'Grimório',
     kinds: ['apps', 'games'],
@@ -68,6 +135,7 @@ export const PROJECTS = [
     ],
     shots: [
       shot('grimorio-build', 'Build: plain-word search ("pirates that make treasure"), deck list and suggestions', 'Construir: pesquisa em linguagem simples («piratas que fazem tesouros»), lista e sugestões'),
+      shot('grimorio-coliseum', 'Coliseum in motion: a 4-player Commander pod replayed from a tournament', 'Coliseu em movimento: uma mesa de Commander a 4 repetida de um torneio', false),
       shot('grimorio-suggestions', 'Strengthen the deck: explained swaps by role', 'Reforçar o baralho: trocas explicadas por função'),
       shot('grimorio-game', 'Coliseum: Forge plays your deck, with the live stack', 'Coliseu: o Forge joga o teu baralho, com a pilha ao vivo'),
       shot('grimorio-universe', 'Universe: the 3D map of every card', 'Universo: o mapa 3D de todas as cartas'),
@@ -124,6 +192,67 @@ export const PROJECTS = [
     ],
     shots: [shot('sb2-cover', 'SpaceBourne 2 Realism set cover art', 'Arte de capa do conjunto SpaceBourne 2 Realism')],
     roster: true,
+  },
+  {
+    id: 'caribbean',
+    name: 'Caribbean Legend Mods',
+    roster: true,
+    kinds: ['mods'],
+    stack: ['Game script patches', 'Python', 'Open text-to-speech models'],
+    licence: {
+      en: "MIT for the DL Forge code. The game, other authors' mods and the voice models keep their own terms",
+      pt: 'MIT no código do DL Forge. O jogo, os mods de outros autores e os modelos de voz mantêm os seus termos',
+    },
+    status: { en: 'Released · Steam Workshop · 6 marked WIP', pt: 'Publicados · Steam Workshop · 6 marcados WIP' },
+    type: { en: 'Game script patches · Steam Workshop items', pt: 'Patches aos scripts do jogo · itens da Steam Workshop' },
+    platforms: { en: 'PC · Steam Workshop', pt: 'PC · Steam Workshop' },
+    tagline: {
+      en: 'Twenty mods for Caribbean Legend: Age of Pirates, built and tested together.',
+      pt: 'Vinte mods para Caribbean Legend: Age of Pirates, feitos e testados em conjunto.',
+    },
+    summary: {
+      en: "Twenty free mods for Caribbean Legend: Age of Pirates, built and tested together on the November 2026 game update, all on the Steam Workshop. They live in Salt & Wind - Free Captain's Caribbean, a Workshop collection that puts them next to the other mods we recommend. Harbour Accord is the glue: it makes the big freeplay mods work together on the current build.",
+      pt: "Vinte mods gratuitos para Caribbean Legend: Age of Pirates, feitos e testados em conjunto sobre a atualização do jogo de novembro de 2026, todos na Steam Workshop. Vivem na Salt & Wind - Free Captain's Caribbean, uma coleção da Workshop que os junta aos outros mods que recomendamos. O Harbour Accord é a cola: põe os grandes mods de jogo livre a funcionar juntos na versão atual.",
+    },
+    problem: {
+      en: "After the November 2026 update, several popular mods replaced whole game scripts, so they overwrote each other, skipped silently or crashed. These mods use the game's own #find / #replacewith format instead: a patch changes a few lines of a script and leaves the rest alone, so several mods can touch the same file.",
+      pt: 'Depois da atualização de novembro de 2026, vários mods populares substituíam scripts inteiros do jogo, por isso apagavam-se uns aos outros, falhavam em silêncio ou faziam o jogo ir abaixo. Estes mods usam antes o formato do próprio jogo, #find / #replacewith: um patch muda algumas linhas de um script e deixa o resto, por isso vários mods podem mexer no mesmo ficheiro.',
+    },
+    features: {
+      en: [
+        'Harbour Accord: one compatibility pack that lets the big freeplay mods live together',
+        'Sea battles with sense: crews on the broadside that is fighting, ammunition chosen by role, bow and stern guns with their own calibre',
+        'Boarding in waves with the real crews, knock-outs and prisoners',
+        'Captains who trade and fight on the world map on your orders, and officers who steer and fire while you command',
+        'Towns that react: a garrison that answers crimes, street brawls, credit with traders, smugglers selling foreign colours',
+        'Voices of the Nations: French, Spanish and Dutch colonies greet you in their own language, with synthetic voices from open text-to-speech models',
+        'RED MODE: a hardcore switch that makes everyone mortal, quest characters included',
+      ],
+      pt: [
+        'Harbour Accord: um pacote de compatibilidade que deixa os grandes mods de jogo livre viver juntos',
+        'Combates no mar com lógica: guarnições no bordo que está a combater, munição escolhida pelo papel de cada navio, canhões de proa e popa com calibre próprio',
+        'Abordagens em vagas com as tripulações reais, homens postos fora de combate e prisioneiros',
+        'Capitães que comerciam e combatem no mapa-mundo às tuas ordens, e oficiais que governam o navio e disparam enquanto comandas',
+        'Cidades que reagem: uma guarnição que responde aos crimes, rixas na rua, crédito com os comerciantes, contrabandistas que vendem bandeiras estrangeiras',
+        'Voices of the Nations: as colónias francesas, espanholas e holandesas cumprimentam-te na sua língua, com vozes sintéticas de modelos abertos de texto para voz',
+        'RED MODE: um interruptor hardcore que torna todos mortais, personagens de missões incluídas',
+      ],
+    },
+    note: {
+      en: 'WIP marks the newest, lightly tested mods. Subscribe on the Workshop or install by hand from the repository, one way per mod: loading the same mod twice makes the game fail. Caribbean Legend belongs to its developers and publisher; this is a fan project with no affiliation to them.',
+      pt: 'WIP marca os mods mais recentes, ainda pouco testados. Subscreve na Workshop ou instala à mão a partir do repositório, uma via por mod: carregar o mesmo mod duas vezes faz o jogo falhar. O Caribbean Legend pertence aos seus criadores e editora; este é um projeto de fãs sem ligação a eles.',
+    },
+    links: [
+      { label: { en: 'Salt & Wind collection', pt: 'Coleção Salt & Wind' }, href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3843534643' },
+      { label: { en: 'Source & manual install', pt: 'Código e instalação manual' }, href: GH + 'CaribbeanLegend-Mods' },
+    ],
+    shots: [
+      shot('caribbean-cover', 'Fifteen of the twenty mods, by their Workshop covers', 'Quinze dos vinte mods, pelas capas da Workshop'),
+      shot('caribbean-harbour-accord', 'Harbour Accord: the compatibility pack', 'Harbour Accord: o pacote de compatibilidade'),
+      shot('caribbean-broadside-crews', 'Broadside Crews: gun crews work the broadside that is fighting', 'Broadside Crews: as guarnições passam para o bordo que está a combater'),
+      shot('caribbean-town-watch', 'Town Watch: the garrison answers crimes in town', 'Town Watch: a guarnição responde aos crimes na cidade'),
+      shot('caribbean-voices-of-the-nations', 'Voices of the Nations: towns greet you in their own language', 'Voices of the Nations: as cidades cumprimentam-te na sua língua'),
+    ],
   },
   {
     id: 'maestro',
@@ -564,8 +693,8 @@ export const PROJECTS = [
       pt: 'Uma janela de jogo em três monitores independentes, sem NVIDIA Surround.',
     },
     summary: {
-      en: 'A family of small Windows tools, one per game. Each solves the specific way that game refuses to span mixed displays.',
-      pt: 'Uma família de pequenas ferramentas para Windows, uma por jogo. Cada uma resolve a forma específica como esse jogo se recusa a ocupar ecrãs diferentes.',
+      en: 'A family of small Windows tools, one per game. Each solves the specific way that game refuses to span mixed displays. Preflight now downloads and runs them for you, with OpenTrack and your controllers in the same click.',
+      pt: 'Uma família de pequenas ferramentas para Windows, uma por jogo. Cada uma resolve a forma específica como esse jogo se recusa a ocupar ecrãs diferentes. Agora o Preflight descarrega-as e corre-as por ti, com o OpenTrack e os teus controladores no mesmo clique.',
     },
     problem: {
       en: 'X4 asks Windows about the selected monitor and keeps snapping an oversized window back onto one display. A generic window mover ends up fighting that resize loop, so the boundary has to be set before the window exists.',
@@ -592,6 +721,7 @@ export const PROJECTS = [
       pt: 'Só gestão de janelas: projeção tripla nativa, campo de visão por monitor e correção de molduras ficam de fora. No X4 o HUD e os mapas podem esticar. O visual é um diagrama do layout documentado, não uma captura do jogo.',
     },
     links: [
+      { label: { en: 'Preflight: all of them in one launcher', pt: 'Preflight: todas num só launcher' }, href: GH + 'preflight' },
       { label: { en: 'X4 Triple Screen', pt: 'X4 Triple Screen' }, href: GH + 'x4-triple-screen' },
       { label: { en: 'DoubtSpan', pt: 'DoubtSpan' }, href: GH + 'doubtspan' },
       { label: { en: 'Star Citizen', pt: 'Star Citizen' }, href: GH + 'star-citizen-triple-screen' },
@@ -601,12 +731,12 @@ export const PROJECTS = [
   },
   {
     id: 'stellaris',
-    name: 'MPP FLEX + FlexScript',
+    name: 'Stellaris: MPP FLEX + FlexScript',
     kinds: ['mods', 'tools'],
     visual: 'console',
     stack: ['Stellaris mod', 'Python'],
     licence: { en: 'FlexScript: MIT. The mod builds on MPP by Athinks', pt: 'FlexScript: MIT. O mod parte do MPP de Athinks' },
-    status: { en: 'Steam Workshop mod · released tool', pt: 'Mod na Steam Workshop · ferramenta publicada' },
+    status: { en: 'Steam Workshop mod · Stellaris 4.6 · FlexScript 2.2.0', pt: 'Mod na Steam Workshop · Stellaris 4.6 · FlexScript 2.2.0' },
     type: { en: 'Paradox script mod · Python tool', pt: 'Mod em script Paradox · ferramenta em Python' },
     platforms: { en: 'PC · Steam Workshop', pt: 'PC · Steam Workshop' },
     tagline: {
@@ -614,8 +744,8 @@ export const PROJECTS = [
       pt: 'Um mod de Stellaris e uma ferramenta que tornam a criação de impérios configurável.',
     },
     summary: {
-      en: 'More Picks & Points (FLEX edition) changes the points available for ethics, civics and species traits. FlexScript lets players pick presets or custom values without hand-editing the mod files, and its server mode prepares one shared configuration for friends playing together.',
-      pt: 'O More Picks & Points (edição FLEX) muda os pontos disponíveis para éticas, cívicas e traços de espécie. O FlexScript deixa escolher predefinições ou valores próprios sem editar os ficheiros à mão, e o modo servidor prepara uma configuração comum para amigos que jogam juntos.',
+      en: 'More Picks & Points (FLEX edition) raises the points for ethics, civics and species traits, for players and computer empires alike. FlexScript sets the values without hand-editing the mod files, rebuilds MPP from the current game files when Stellaris updates, and its server mode prepares one shared configuration for friends playing together.',
+      pt: 'O More Picks & Points (edição FLEX) aumenta os pontos de éticas, cívicas e traços de espécie, para os jogadores e para os impérios do computador. O FlexScript define os valores sem editar os ficheiros do mod à mão, reconstrói o MPP a partir dos ficheiros atuais do jogo quando o Stellaris atualiza, e o modo servidor prepara uma configuração comum para amigos que jogam juntos.',
     },
     problem: {
       en: 'Stellaris gives a budget to the choices that define a civilisation. Raising it changes what players, and the computer-controlled empires, can create.',
@@ -623,25 +753,32 @@ export const PROJECTS = [
     },
     features: {
       en: [
-        'Vanilla, standard or custom presets from a console menu',
-        'Finds the relevant files and writes the selected values',
-        'Server mode for multiplayer sessions',
+        'Vanilla, standard, beast or custom values from a console menu',
+        'Finds the game and the mod in every Steam library, then writes the selected values',
+        'Notices a Stellaris update and re-syncs MPP, without resetting the defines other mods change',
+        'Tells you when a newer MPP is on the Workshop',
+        'Headless --auto and --check modes for a shortcut or the Windows Task Scheduler',
+        'Server mode: one settings file shared with friends, so every player runs the same values',
         'Standard preset: ETHOS_MAX_POINTS 3 → 5, GOVERNMENT_CIVIC_POINTS_BASE 2 → 5',
       ],
       pt: [
-        'Predefinições vanilla, standard ou personalizadas num menu de consola',
-        'Encontra os ficheiros certos e escreve os valores escolhidos',
-        'Modo servidor para sessões multijogador',
+        'Valores vanilla, standard, beast ou personalizados num menu de consola',
+        'Encontra o jogo e o mod em todas as bibliotecas do Steam e escreve os valores escolhidos',
+        'Deteta uma atualização do Stellaris e volta a sincronizar o MPP, sem repor os defines que outros mods mudam',
+        'Avisa quando há um MPP mais recente na Workshop',
+        'Modos sem interação --auto e --check, para um atalho ou o Agendador de Tarefas do Windows',
+        'Modo servidor: um ficheiro de definições partilhado com os amigos, para todos jogarem com os mesmos valores',
         'Predefinição standard: ETHOS_MAX_POINTS 3 → 5, GOVERNMENT_CIVIC_POINTS_BASE 2 → 5',
       ],
     },
     note: {
-      en: 'Stellaris belongs to its creators. Compatibility depends on the game version and other installed mods.',
-      pt: 'O Stellaris pertence aos seus criadores. A compatibilidade depende da versão do jogo e dos outros mods.',
+      en: 'Targets Stellaris 4.6. MPP also raises the limits for computer-controlled empires, which changes the balance. Stellaris belongs to its creators. Mods that change traits, ethics, civics or species archetypes may conflict.',
+      pt: 'Feito para o Stellaris 4.6. O MPP também aumenta os limites dos impérios controlados pelo computador, o que muda o equilíbrio. O Stellaris pertence aos seus criadores. Mods que mudem traços, éticas, cívicas ou arquétipos de espécie podem entrar em conflito.',
     },
     links: [
       { label: { en: 'Steam Workshop', pt: 'Steam Workshop' }, href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3038118849' },
       { label: { en: 'FlexScript source', pt: 'Código do FlexScript' }, href: GH + 'Stellaris_flexScript' },
+      { label: { en: 'FlexScript releases', pt: 'Releases do FlexScript' }, href: GH + 'Stellaris_flexScript/releases' },
     ],
     shots: [],
   },
@@ -693,4 +830,31 @@ export const SB2_MODS = [
   ['HardcoreSpaceRealism', 'Hardcore Space Realism', 'Space combat with weight: pod catchers, retreats, ship damage', 'Combate espacial com peso: recolha de cápsulas, retiradas, danos nas naves'],
 ].map(([repo, name, en, pt, core]) => ({ href: GH + 'SpaceBourne2-' + repo, name, line: { en, pt }, core: !!core }));
 
-export const FEATURED = ['grimorio', 'sb2', 'maestro', 'looselips'];
+// Caribbean Legend set, from the CaribbeanLegend-Mods README table. Workshop ids from the same table.
+export const CARIBBEAN_MODS = [
+  ['3844908924', 'Harbour Accord', 'Compatibility pack: the big freeplay mods work together on the current build', 'Pacote de compatibilidade: os grandes mods de jogo livre funcionam juntos na versão atual', true],
+  ['3844909623', 'Broadside Crews', 'Gun crews work the broadside that is fighting', 'As guarnições passam para o bordo que está a combater'],
+  ['3844910011', 'Ammunition by Role', 'Pirates cripple and board, merchants run, navies sink', 'Os piratas desarvoram e abordam, os mercadores fogem, as marinhas afundam'],
+  ['3844910380', 'Storms Keep Moving', 'Storms move on while you wait in port', 'As tempestades seguem caminho enquanto esperas no porto'],
+  ['3845047421', 'Town Watch', 'The garrison answers crimes in town, and a bribe can buy you two quiet hours', 'A guarnição responde aos crimes na cidade, e um suborno compra duas horas de sossego'],
+  ['3845047814', 'Flag Merchant', 'Smugglers sell foreign colours', 'Os contrabandistas vendem bandeiras estrangeiras'],
+  ['3845048103', 'Steel and Shot', 'Blades and guns hurt everyone the same, no more spongy enemies', 'Lâminas e armas de fogo ferem todos por igual, acabaram-se os inimigos-esponja'],
+  ['3845048519', 'Street Brawls', 'The odd street fight breaks out in town', 'De vez em quando rebenta uma rixa nas ruas'],
+  ['3845048760', "Trader's Credit", 'A trader short of coin keeps the rest as credit for other goods', 'Um comerciante sem dinheiro que chegue guarda o resto como crédito para outras mercadorias'],
+  ['3845049453', 'Shore Party', 'Take up to three men from your crew ashore, swordsmen or musketeers', 'Leva até três homens da tripulação para terra, espadachins ou mosqueteiros'],
+  ['3845259757', 'RED MODE', 'A hardcore switch that makes everyone mortal, quest characters included', 'Um interruptor hardcore que torna todos mortais, personagens de missões incluídas'],
+  ['3845313699', 'Sky Above', 'Look up at the sails and the sky from your ship', 'Olha para cima, para as velas e o céu, a partir do teu navio'],
+  ['3845825424', 'Grapple and Board', 'Real crews board in waves, with knock-outs and prisoners', 'As tripulações reais abordam em vagas, com homens postos fora de combate e prisioneiros'],
+  ['3846409699', 'Up from the Ranks', 'Promote a sailor from your crew to officer or captain', 'Promove um marinheiro da tripulação a oficial ou capitão'],
+  ['3846478183', 'Crew Weight Fix', 'The hold always counts every man aboard', 'O porão conta sempre todos os homens a bordo'],
+  ['3846478885', 'Realistic Weights', 'Heavier men and guns, Crew Weight Fix included: pick one of the two · WIP', 'Homens e canhões mais pesados, com o Crew Weight Fix incluído: escolhe um dos dois · WIP'],
+  ['3846479380', 'Mixed Guns', 'Bow and stern guns with their own calibre · WIP', 'Canhões de proa e popa com calibre próprio · WIP'],
+  ['3846479974', "Captains' Orders", 'Send captains to trade and fight on the world map · WIP', 'Manda capitães comerciar e combater no mapa-mundo · WIP'],
+  ['3846947908', 'Officers in Battle', 'Your officers steer and fire while you command · WIP', 'Os teus oficiais governam o navio e disparam enquanto comandas · WIP'],
+  ['3847646725', 'Voices of the Nations', 'Towns greet you in their own language · WIP', 'As cidades cumprimentam-te na sua língua · WIP'],
+].map(([id, name, en, pt, core]) => ({ href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=' + id, name, line: { en, pt }, core: !!core }));
+
+// Mod lists shown inside a case file, by project id.
+export const ROSTERS = { sb2: SB2_MODS, caribbean: CARIBBEAN_MODS };
+
+export const FEATURED = ['preflight', 'grimorio', 'sb2', 'maestro', 'looselips'];
