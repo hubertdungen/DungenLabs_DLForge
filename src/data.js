@@ -137,7 +137,7 @@ export const PROJECTS = [
       { label: { en: 'Downloads', pt: 'Transferências' }, href: GH + 'grimorio/releases' },
     ],
     shots: [
-      clip('grimorio-tour', 'The two-minute tour: your deck, explained suggestions, plain-word search, analysis, proxy printing and a Coliseum game', 'A visita de dois minutos: o teu baralho, sugestões explicadas, pesquisa em linguagem simples, análise, impressão de proxies e um jogo no Coliseu'),
+      clip('grimorio-tour', 'Recorded live: the library, a deck and its art, plain-word search, explained swaps, analysis, the 3D card universe and a Commander pod replayed in the Coliseum', 'Gravado ao vivo: a biblioteca, um baralho e as suas artes, pesquisa em linguagem simples, trocas explicadas, análise, o universo 3D das cartas e uma mesa de Commander repetida no Coliseu'),
       shot('grimorio-build', 'Build: plain-word search ("pirates that make treasure"), deck list and suggestions', 'Construir: pesquisa em linguagem simples («piratas que fazem tesouros»), lista e sugestões'),
       shot('grimorio-suggestions', 'Strengthen the deck: explained swaps by role', 'Reforçar o baralho: trocas explicadas por função'),
       shot('grimorio-game', 'Coliseum: Forge plays your deck, with the live stack', 'Coliseu: o Forge joga o teu baralho, com a pilha ao vivo'),
